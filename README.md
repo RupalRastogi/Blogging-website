@@ -1,9 +1,9 @@
-#📝 Blogify – Blogging Website
+# 📝 Blogify – Blogging Website
 
 A simple blogging platform built with Node.js, Express, MongoDB, and EJS.
 Users can create blogs, upload cover images, view blogs, and add comments.
 
-#🚀 Features
+# 🚀 Features
 
 ✍️ Create & Publish Blogs with title, content, and cover image.
 
@@ -17,7 +17,7 @@ Users can create blogs, upload cover images, view blogs, and add comments.
 
 📚 Blog Listing & Detail View with author information.
 
-#🛠️ Tech Stack
+# 🛠️ Tech Stack
 
 Backend: Node.js, Express.js
 
